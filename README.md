@@ -1,2 +1,2 @@
 # marlin-harness
-multi agent renfocemnt learning insights harness
+Multi-agent Reinforcement Learning insights harness
